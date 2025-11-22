@@ -12,7 +12,7 @@ jobs:
     environment: dev
     steps:
       - name: Check out repository code
-        uses: actions/checkout@v2
+        uses: actions/checkout@v6
         
       - name: 'Az CLI login'
         uses: azure/login@v2
